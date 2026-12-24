@@ -8,13 +8,13 @@ Juego web interactivo de tragamonedas promocional (HTML/CSS/JS autocontenido en 
 ![Código QR para jugar la Tragamonedas de Premios](./qr-tragamonedas.png)
 
 ## Características
-- **1 intento diario por dispositivo** con persistencia local y reloj en vivo anti-captura.
+- **Hasta 3 intentos diarios por dispositivo** (hasta ganar 1 premio) con persistencia local y reloj en vivo anti-captura.
 - **Premio Mayor**: 1 producto gratis (con vista previa de los productos participantes).
 - **Tabla de probabilidades exacta** (escala entera sobre `100,000,000`):
-  - **Sin premio**: `75.000000%`
+  - **Sin premio**: `76.000000%`
   - **5% de descuento**: `22.999039%`
-  - **10% de descuento**: `1.500000%`
-  - **15% de descuento**: `0.500000%`
+  - **10% de descuento**: `0.750000%`
+  - **15% de descuento**: `0.250000%`
   - **Premios mayores (20% a 1 Producto Gratis)**: `0.000961%`
 - Efectos de sonido sintetizados con Web Audio API (sin dependencias externas) y confeti en Canvas.
 
